@@ -1,0 +1,31 @@
+{
+    "project": "MovieIQ",
+    "algorithm": "Random Forest Classifier",
+    "n_estimators": 300,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "training_records": 1600,
+    "testing_records": 400,
+    "number_of_features": 12,
+    "features": [
+        "budget",
+        "runtime",
+        "genre_Action",
+        "genre_Adventure",
+        "genre_Animation",
+        "genre_Comedy",
+        "genre_Drama",
+        "genre_Horror",
+        "genre_Romance",
+        "genre_Science Fiction",
+        "genre_Thriller",
+        "genre_Unknown"
+    ],
+    "target": "success",
+    "accuracy": 0.6925,
+    "balanced_accuracy": 0.5178119094527763,
+    "precision": 0.8144654088050315,
+    "recall": 0.8018575851393189,
+    "f1_score": 0.8081123244929798,
+    "roc_auc": 0.5101322825781031
+}
