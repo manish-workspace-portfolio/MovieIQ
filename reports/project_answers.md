@@ -840,19 +840,43 @@ This probability represents the model's estimated output and should not be inter
 
 The application successfully loaded the processed dataset, trained Random Forest model and model metadata. Interactive filters, visualisations, statistical results and movie predictions were tested successfully.
 
-5. MovieIQ will be deployed using Streamlit Community Cloud.
+5. MovieIQ was successfully deployed using Streamlit Community Cloud.
 
-The GitHub repository will contain the Streamlit application, processed dataset, trained Random Forest model, model metadata, requirements.txt and supporting project files.
+The GitHub repository contains the Streamlit application, processed dataset, trained Random Forest model, model metadata, requirements.txt and supporting project files.
 
-MovieIQ.py will serve as the main application entry point.
+MovieIQ.py serves as the main application entry point.
 
-The deployment configuration will be verified to ensure that the required Python dependencies, file paths and supporting model files work correctly in the cloud environment.
+The deployment configuration was successfully used to load the required Python dependencies, dataset, trained Random Forest model and model metadata in the cloud environment.
 
-The publicly accessible application will be tested to verify dashboard functionality and movie predictions.
+The deployed application successfully displayed the MovieIQ dashboard, including the movie dataset overview and KPI metrics.
 
-Live Application URL: To be updated after successful deployment.
+The application is publicly accessible through Streamlit Community Cloud.
 
-Deployment changes: To be documented after deployment testing.
+Deployment Changes:
+
+Connected the MovieIQ GitHub repository to Streamlit Community Cloud.
+
+Selected the main branch and configured MovieIQ.py as the application entry point.
+
+Configured the public application URL.
+
+Used the updated requirements.txt to install the necessary Python dependencies.
+
+Ensured that the processed dataset, reproducible Random Forest model and model metadata were available to the application.
+
+Successfully deployed the application to Streamlit Community Cloud.
+
+Verified the successful loading of the dataset, trained model and metadata through the application's success message.
+
+GitHub Repository:
+https://github.com/manish-workspace-portfolio/MovieIQ
+
+Live Application URL:
+https://movie-predictive-film-success.streamlit.app/
+
+Deployment Status: Successfully deployed.
+
+Deployment Platform: Streamlit Community Cloud.
 
 REFLECTION:
 MovieIQ can provide useful initial insights into potential movie success using historical movie data and machine learning predictions.
